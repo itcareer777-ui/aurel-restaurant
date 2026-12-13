@@ -1,0 +1,247 @@
+ 
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AUREL — современная европейская кухня и искусство гостеприимства.">
+    <meta name="theme-color" content="#111111">
+    <title>AUREL — Fine Dining Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <a href="#home" class="logo">AUREL<span>.</span></a>
+
+        <nav class="navigation" id="navigation" aria-label="Главное меню">
+            <a href="#home">Главная</a>
+            <a href="#about">О ресторане</a>
+            <a href="#menu">Меню</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="language-button" type="button">EN</button>
+            <a href="#reservation" class="button button-outline">
+                Забронировать
+            </a>
+            <button class="menu-toggle" type="button"
+                aria-label="Открыть меню"
+                aria-controls="navigation"
+                aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <p class="eyebrow">FINE DINING · EST. 2026</p>
+                <h1>Искусство<br>быть особенным.</h1>
+                <p class="hero-description">
+                    Современная европейская кухня.
+                    Безупречный вкус. Незабываемые моменты.
+                </p>
+                <div class="hero-actions">
+                    <a href="#reservation" class="button button-primary">
+                        Забронировать стол
+                    </a>
+                    <a href="#menu" class="button button-outline">
+                        Смотреть меню
+                    </a>
+                </div>
+            </div>
+            <a href="#about" class="scroll-indicator">
+                Откройте AUREL ↓
+            </a>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="about-image"></div>
+            <div class="about-content">
+                <p class="eyebrow">НАША ФИЛОСОФИЯ</p>
+                <h2>Больше, чем ресторан.</h2>
+                <p>
+                    AUREL — пространство, где гастрономия
+                    встречается с искусством, а каждая деталь
+                    становится частью особенного вечера.
+                </p>
+                <p>
+                    Мы объединяем европейские традиции,
+                    современные техники приготовления
+                    и тщательно отобранные ингредиенты.
+                </p>
+                <a href="#menu" class="text-link">
+                    Познакомиться с кухней →
+                </a>
+            </div>
+        </section>
+
+        <section class="menu section" id="menu">
+            <div class="section-heading">
+                <p class="eyebrow">ГАСТРОНОМИЯ</p>
+                <h2>Коллекция вкусов</h2>
+                <p>Авторские блюда для особенных моментов.</p>
+            </div>
+
+            <div class="menu-grid">
+
+                <article class="dish-card">
+                    <div class="dish-image dish-one"></div>
+                    <div class="dish-content">
+                        <span class="dish-category">ОСНОВНОЕ БЛЮДО</span>
+                        <h3>Филе миньон</h3>
+                        <p>Говядина, трюфельное пюре, соус демиглас.</p>
+                        <span class="dish-price">2 490 ₽</span>
+                    </div>
+                </article>
+
+                <article class="dish-card">
+                    <div class="dish-image dish-two"></div>
+                    <div class="dish-content">
+                        <span class="dish-category">ОСНОВНОЕ БЛЮДО</span>
+                        <h3>Лосось AUREL</h3>
+                        <p>Нежный лосось, спаржа и сливочный соус.</p>
+                        <span class="dish-price">1 890 ₽</span>
+                    </div>
+                </article>
+
+                <article class="dish-card">
+                    <div class="dish-image dish-three"></div>
+                    <div class="dish-content">
+                        <span class="dish-category">ДЕСЕРТ</span>
+                        <h3>Шоколадный фондан</h3>
+                        <p>Тёмный шоколад и ванильное мороженое.</p>
+                        <span class="dish-price">790 ₽</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="chef section">
+            <div class="chef-content">
+                <p class="eyebrow">МАСТЕРСТВО И ВДОХНОВЕНИЕ</p>
+                <h2>Искусство на каждой тарелке.</h2>
+                <p>
+                    Наша кухня — это внимание к деталям,
+                    уважение к продуктам и стремление
+                    создавать новые гастрономические впечатления.
+                </p>
+                <p class="chef-signature">Команда AUREL</p>
+            </div>
+            <div class="chef-image"></div>
+        </section>
+
+        <section class="gallery section" id="gallery">
+            <div class="section-heading">
+                <p class="eyebrow">АТМОСФЕРА</p>
+                <h2>Пространство для впечатлений</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-image gallery-one"></div>
+                <div class="gallery-image gallery-two"></div>
+                <div class="gallery-image gallery-three"></div>
+            </div>
+        </section>
+
+        <section class="reservation section" id="reservation">
+            <div class="section-heading">
+                <p class="eyebrow">ВАШ ОСОБЕННЫЙ ВЕЧЕР</p>
+                <h2>Забронируйте стол</h2>
+                <p>Позвольте нам создать незабываемый момент.</p>
+            </div>
+
+            <form class="reservation-form" id="reservationForm">
+
+                <label>
+                    Ваше имя
+                    <input type="text" name="name"
+                        placeholder="Имя" required>
+                </label>
+
+                <label>
+                    Дата
+                    <input type="date" name="date" required>
+                </label>
+
+                <label>
+                    Время
+                    <select name="time" required>
+                        <option value="">Выберите время</option>
+                        <option>17:00</option>
+                        <option>18:00</option>
+                        <option>19:00</option>
+                        <option>20:00</option>
+                        <option>21:00</option>
+                        <option>22:00</option>
+                    </select>
+                </label>
+
+                <label>
+                    Количество гостей
+                    <select name="guests" required>
+                        <option value="1">1 гость</option>
+                        <option value="2" selected>2 гостя</option>
+                        <option value="3">3 гостя</option>
+                        <option value="4">4 гостя</option>
+                        <option value="5">5 гостей</option>
+                        <option value="6">6 гостей</option>
+                    </select>
+                </label>
+
+                <button type="submit" class="button button-primary">
+                    Забронировать стол
+                </button>
+
+                <p class="form-note">
+                    Демонстрационная форма. Реальное бронирование
+                    не производится.
+                </p>
+
+                <p id="reservationMessage" role="status"></p>
+
+            </form>
+        </section>
+
+        <section class="contacts section" id="contacts">
+            <div class="section-heading">
+                <p class="eyebrow">ДОБРО ПОЖАЛОВАТЬ</p>
+                <h2>Ждём вас в AUREL</h2>
+            </div>
+
+            <div class="contacts-grid">
+                <div>
+                    <h3>Режим работы</h3>
+                    <p>Понедельник — Воскресенье</p>
+                    <p>12:00 — 23:00</p>
+                </div>
+                <div>
+                    <h3>Бронирование</h3>
+                    <a href="#reservation">Выбрать столик →</a>
+                </div>
+                <div>
+                    <h3>AUREL Restaurant</h3>
+                    <p>Современная европейская кухня</p>
+                    <p>Fine Dining Experience</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <a href="#home" class="logo">AUREL<span>.</span></a>
+        <p>© 2026 AUREL. Fine Dining Experience.</p>
+        <p>Демонстрационный проект для портфолио.</p>
+    </footer>
+
+</body>
+</html>
